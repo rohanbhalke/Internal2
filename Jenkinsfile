@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        REGISTRY = "localhost:5009"
+        REGISTRY = "localhost:5050"
         IMAGE_NAME = "rohanbhalke22"
     }
 
