@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        REGISTRY = "localhost:5000"
+        REGISTRY = "localhost:5009"
         IMAGE_NAME = "abh-app"
     }
 
@@ -15,6 +15,7 @@ pipeline {
 
         stage('2. Application Build & Test') {
             steps {
+                
                 bat 'C:\\Users\\student\\AppData\\Local\\Programs\\Python\\Python313\\python.exe'
             }
         }
@@ -39,4 +40,3 @@ pipeline {
         }
     }
 }
-
